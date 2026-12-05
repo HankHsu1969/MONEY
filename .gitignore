@@ -1,0 +1,8 @@
+# 個人帳本資料，不要上傳
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+__pycache__/
+*.pyc
